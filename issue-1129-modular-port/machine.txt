@@ -1,0 +1,6 @@
+os: Microsoft Windows 11 Pro (10.0.26300)
+cpu: AMD Ryzen 9 7900X 12-Core Processor            , 24 threads
+runs: 3 interleaved per build and scenario
+build: before=7dd50e9 (develop)
+build: after=1045cbe (interactive tempo mapping)
+mapped scenario: 8 RePitch warped audio tracks at the same tempo map. Baseline manually edits tempo points and stretches audio. Feature build commits a 250 ms beat-8 remap and preserves original playback.
